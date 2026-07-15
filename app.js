@@ -48,7 +48,7 @@ let folio=serial==="No especificado"?"XE-"+Date.now().toString().slice(-8):seria
 let lh=pc(100-this.data.ls.centerValue*500-Math.max(0,90-this.data.ls.max*100)),rh=pc(100-this.data.rs.centerValue*500-Math.max(0,90-this.data.rs.max*100));
 doc.setFillColor(...D);doc.rect(0,0,W,30,"F");doc.setFillColor(...G);doc.rect(0,29,W,1,"F");
 t("XE",14,13,19,"bold",G);t("CONTROLLER LAB PRO",34,13,14,"bold",[225,225,225]);t("PROFESSIONAL CONTROLLER DIAGNOSTIC REPORT",14,21,6.5,"bold",[155,155,155]);
-t("XE SERVICIO ELECTRÓNICO",196,12,7,"bold",G,"right");t("CHILPANCINGO, GUERRERO",196,19,6,"normal",[160,160,160],"right");
+t("XE SERVICIO ELECTRÓNICO",196,12,7,"bold",G,"right");t("CHILPANCINGO, GUERRERO, holaaaaaaa FRANCISCO",196,19,6,"normal",[160,160,160],"right");
 t("REPORTE TÉCNICO DE DIAGNÓSTICO",14,40,11,"bold");t("FOLIO "+folio,196,40,7,"bold",G,"right");ln(14,44,196,44,[205,185,125]);
 t("CLIENTE",14,50,6,"bold",Y);t(fit(name,32),14,55,8,"bold");t("CONTROL",75,50,6,"bold",Y);t(fit(this.profile.name,34),75,55,8,"bold");t("PERFIL",142,50,6,"bold",Y);t(fit(this.profile.label,20),142,55,8,"bold");
 bx(14,62,182,31,P,[205,185,125]);t("XE SCORE",21,70,7,"bold",G);t(this.data.score+"/100",21,83,20,"bold");t(this.data.classification,62,75,15,"bold",this.data.score>=80?OK:BAD);
